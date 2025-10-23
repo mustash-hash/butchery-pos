@@ -1,0 +1,88 @@
+# Butchery POS - Ignore Rules
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# PHP Temporary Files
+*.log
+*.cache
+
+# Database Configuration (IMPORTANT - Don't upload passwords!)
+config/database.php
+config/config.php
+
+# But keep templates
+!config/database.template.php
+!config/config.template.php
+
+# Uploaded Files (User uploaded images, documents)
+uploads/
+!uploads/.gitkeep
+
+# Temporary Files
+tmp/
+temp/
+cache/
+
+# Database Backups
+*.sql
+backup/
+backups/
+
+# Composer
+vendor/
+composer.lock
+
+# Node Modules (if using any JS tools)
+node_modules/
+package-lock.json
+
+# Environment Files
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+error_log
+access_log
+
+# Test Files
+test/
+tests/
+phpunit.xml
+
+# Documentation Build
+_site/
+.sass-cache/
+
+# Sensitive Information
+secrets/
+private/
+
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+
+# Session Files
+sessions/
+*.sess
